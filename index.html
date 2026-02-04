@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Holistic guidance for body and mind harmony. Fly-Aerial Yoga, Hatha Yoga, Reiki, Meditation, and Body-Oriented Therapy in London. Transformative wellness practices for those seeking integration of movement, mindfulness, and presence.">
+    <title>Alina Smirnova-Yefimenko | Holistic Yoga & Wellness Guide | London</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #4A4845;
+            font-weight: 400;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            color: #2C2A28;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+        }
+        
+        h3, h4 {
+            font-family: 'Inter', sans-serif;
+            color: #4A4845;
+            font-weight: 500;
+        }
+        
+        .hero-video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(180deg, rgba(44, 42, 40, 0.4) 0%, rgba(44, 42, 40, 0.75) 100%);
+        }
+        
+        .whatsapp-button {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            z-index: 1000;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .whatsapp-button:hover {
+            transform: scale(1.08) translateY(-2px);
+            box-shadow: 0 12px 32px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-button:active {
+            transform: scale(1.02);
+        }
+        
+        .btn-primary {
+            background: #2C2A28;
+            color: #FEFCF9;
+            padding: 18px 40px;
+            border-radius: 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            min-height: 52px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            text-transform: none;
+            border: 1px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-primary:hover::before {
+            left: 100%;
+        }
+        
+        .btn-primary:hover {
+            background: #1a1816;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(44, 42, 40, 0.25);
+            border-color: #2C2A28;
+        }
+        
+        .btn-primary:active {
+            transform: translateY(0);
+            box-shadow: 0 4px 12px rgba(44, 42, 40, 0.2);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #2C2A28;
+            padding: 18px 40px;
+            border: 1.5px solid #E8E5E0;
+            border-radius: 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            min-height: 52px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+        }
+        
+        .btn-secondary:hover {
+            background: #F5F3F0;
+            border-color: #D4B8A8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 184, 168, 0.15);
+        }
+        
+        .btn-secondary:active {
+            transform: translateY(0);
+        }
+        
+        .card {
+            background: #FEFCF9;
+            border: 1px solid #E8E5E0;
+            border-radius: 0;
+            padding: 32px;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4B8A8, transparent);
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+        
+        .card:hover::before {
+            opacity: 1;
+        }
+        
+        .card:hover {
+            border-color: #D4B8A8;
+            box-shadow: 0 12px 40px rgba(44, 42, 40, 0.1);
+            transform: translateY(-4px);
+        }
+        
+        .card-featured {
+            background: linear-gradient(135deg, #FEFCF9 0%, #F5F3F0 100%);
+            border-left: 3px solid #D4B8A8;
+        }
+        
+        .quote {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+            line-height: 1.7;
+            color: #4A4845;
+            font-weight: 300;
+            letter-spacing: -0.01em;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #E8E5E0, transparent);
+            margin: 0 auto;
+            max-width: 200px;
+        }
+        
+        .nav-link {
+            position: relative;
+            padding-bottom: 4px;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: #D4B8A8;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .input-field {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .input-field:focus {
+            border-color: #D4B8A8;
+            box-shadow: 0 0 0 3px rgba(212, 184, 168, 0.1);
+        }
+        
+        .hero-text {
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .scroll-indicator {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        @media (min-width: 768px) {
+            .card {
+                padding: 40px;
+            }
+        }
+        
+        @media (max-width: 767px) {
+            .btn-primary, .btn-secondary {
+                padding: 16px 32px;
+                font-size: 14px;
+                min-height: 48px;
+            }
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            
+            .scroll-indicator {
+                animation: none;
+            }
+        }
+    </style>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-deep': '#2C2A28',
+                        'primary-soft': '#4A4845',
+                        'warm-beige': '#F5F3F0',
+                        'natural-white': '#FEFCF9',
+                        'rose-dust': '#D4B8A8',
+                        'sage-green': '#9FA89A',
+                        'gold-glow': '#C9A96A',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Inter', 'sans-serif'],
+                    },
+                    spacing: {
+                        '18': '4.5rem',
+                        '22': '5.5rem',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-warm-beige">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-natural-white/98 backdrop-blur-md border-b border-E8E5E0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="flex items-center justify-between h-20">
+                <a href="#hero" class="text-primary-deep font-serif text-xl md:text-2xl font-light tracking-tight">Alina Smirnova-Yefimenko</a>
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#about" class="nav-link text-primary-soft text-sm font-light hover:text-primary-deep transition-colors">About</a>
+                    <a href="#philosophy" class="nav-link text-primary-soft text-sm font-light hover:text-primary-deep transition-colors">Philosophy</a>
+                    <a href="#services" class="nav-link text-primary-soft text-sm font-light hover:text-primary-deep transition-colors">Services</a>
+                    <a href="#schedule" class="nav-link text-primary-soft text-sm font-light hover:text-primary-deep transition-colors">Schedule</a>
+                    <a href="#contact" class="nav-link text-primary-soft text-sm font-light hover:text-primary-deep transition-colors">Connect</a>
+                </div>
+                <button class="md:hidden p-2" id="mobile-menu-btn" aria-label="Toggle menu">
+                    <i data-lucide="menu" class="w-6 h-6 text-primary-deep"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-natural-white border-t border-E8E5E0" id="mobile-menu">
+            <div class="px-6 py-6 space-y-5">
+                <a href="#about" class="block text-primary-soft hover:text-primary-deep transition-colors text-base font-light">About</a>
+                <a href="#philosophy" class="block text-primary-soft hover:text-primary-deep transition-colors text-base font-light">Philosophy</a>
+                <a href="#services" class="block text-primary-soft hover:text-primary-deep transition-colors text-base font-light">Services</a>
+                <a href="#schedule" class="block text-primary-soft hover:text-primary-deep transition-colors text-base font-light">Schedule</a>
+                <a href="#contact" class="block text-primary-soft hover:text-primary-deep transition-colors text-base font-light">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <video class="hero-video" autoplay muted loop playsinline poster="">
+            <source src="bg-hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay absolute inset-0 z-10"></div>
+        <div class="relative z-20 text-center px-6 md:px-12 max-w-5xl mx-auto py-40">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-serif font-light text-natural-white mb-8 md:mb-10 leading-[1.1] hero-text" data-aos="fade-up" data-aos-duration="800">
+                Holistic Guidance for<br>Body & Mind Harmony
+            </h1>
+            <p class="text-xl md:text-2xl lg:text-3xl text-natural-white/95 mb-12 md:mb-16 leading-relaxed font-light max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="150" data-aos-duration="800">
+                A sanctuary of movement, mindfulness, and transformation.<br class="hidden md:block">
+                <span class="text-natural-white/85">Where ancient wisdom meets modern practice.</span>
+            </p>
+            <div class="flex flex-col sm:flex-row gap-5 justify-center items-center" data-aos="fade-up" data-aos-delay="300" data-aos-duration="800">
+                <a href="#schedule" class="btn-primary">Begin Your Journey</a>
+                <a href="#schedule" class="text-natural-white/95 underline underline-offset-4 decoration-rose-dust/50 hover:text-rose-dust hover:decoration-rose-dust transition-all duration-300 text-base font-light">View Schedule</a>
+            </div>
+        </div>
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-20 scroll-indicator">
+            <i data-lucide="chevron-down" class="w-7 h-7 text-natural-white/60"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-natural-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20 md:mb-28">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    A Journey of Movement & Mindfulness
+                </h2>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-16 md:gap-20 items-start">
+                <div data-aos="fade-right" data-aos-duration="800">
+                    <p class="text-xl md:text-2xl text-primary-soft leading-relaxed mb-8 font-serif font-light">
+                        Twenty years of professional dance taught me the body's language. The discipline. The grace. The profound connection between movement and presence.
+                    </p>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed mb-8 font-light">
+                        In 2011, I discovered yoga. Not as a replacement, but as a deepening. A way to integrate the physical with the spiritual. The form with the essence.
+                    </p>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed mb-8 font-light">
+                        Today, I guide others through this same integration. Drawing from dance, yoga, Reiki, and body-oriented therapy, I offer a holistic path to wellness. One that honors both the strength of the body and the wisdom of the mind.
+                    </p>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed font-light">
+                        Based in London, I work with those seeking more than exercise. They seek transformation. Harmony. A return to their most authentic self.
+                    </p>
+                </div>
+                <div class="bg-warm-beige p-10 md:p-12" data-aos="fade-left" data-aos-duration="800" data-aos-delay="100">
+                    <h3 class="text-2xl font-sans font-medium text-primary-soft mb-10 tracking-tight">Credentials</h3>
+                    <ul class="space-y-6 text-primary-soft">
+                        <li class="flex items-start group">
+                            <i data-lucide="check" class="w-6 h-6 text-rose-dust mr-4 mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                            <span class="text-lg font-light leading-relaxed">Professional dancer for over two decades</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <i data-lucide="check" class="w-6 h-6 text-rose-dust mr-4 mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                            <span class="text-lg font-light leading-relaxed">Yoga practitioner and teacher since 2011</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <i data-lucide="check" class="w-6 h-6 text-rose-dust mr-4 mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                            <span class="text-lg font-light leading-relaxed">Certified Reiki practitioner</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <i data-lucide="check" class="w-6 h-6 text-rose-dust mr-4 mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                            <span class="text-lg font-light leading-relaxed">Body-oriented therapy specialist</span>
+                        </li>
+                        <li class="flex items-start group">
+                            <i data-lucide="check" class="w-6 h-6 text-rose-dust mr-4 mt-0.5 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
+                            <span class="text-lg font-light leading-relaxed">Holistic wellness guide</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-warm-beige">
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="mb-20 md:mb-28">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    A Holistic Path to Harmony
+                </h2>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <div class="space-y-16 md:space-y-20 mb-20 md:mb-28">
+                <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <h3 class="text-2xl md:text-3xl font-sans font-medium text-primary-soft mb-6 tracking-tight">Body-Mind Integration</h3>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed max-w-2xl mx-auto font-light">
+                        True wellness emerges when the physical and the spiritual align. Every practice honors both.
+                    </p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <h3 class="text-2xl md:text-3xl font-sans font-medium text-primary-soft mb-6 tracking-tight">Individualized Guidance</h3>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed max-w-2xl mx-auto font-light">
+                        Your journey is unique. Your practice should reflect that. Each session is tailored to where you are, not where you should be.
+                    </p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <h3 class="text-2xl md:text-3xl font-sans font-medium text-primary-soft mb-6 tracking-tight">Sustainable Transformation</h3>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed max-w-2xl mx-auto font-light">
+                        Real change happens gradually. Through consistent practice. Through gentle, steady progress. Not through force, but through presence.
+                    </p>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <h3 class="text-2xl md:text-3xl font-sans font-medium text-primary-soft mb-6 tracking-tight">Grounded Spirituality</h3>
+                    <p class="text-lg md:text-xl text-primary-soft leading-relaxed max-w-2xl mx-auto font-light">
+                        The sacred exists in the everyday. In breath. In movement. In the quiet moments between poses. Spirituality that serves, not escapes.
+                    </p>
+                </div>
+            </div>
+            <div class="quote text-center max-w-3xl mx-auto px-6" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+                "Wellness is not a destination. It is a way of being. A daily practice of returning to yourself."
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-natural-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20 md:mb-28">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    Holistic Practices
+                </h2>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="mb-2">
+                        <i data-lucide="wind" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">Fly-Aerial Yoga</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            Elevate your practice. Literally. Aerial yoga combines the strength of traditional yoga with the freedom of suspension. Your body moves through space with grace. Your mind finds new perspectives. Each session builds core strength, flexibility, and a profound sense of release.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Suitable for all levels. Beginners welcome.
+                        </p>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="mb-2">
+                        <i data-lucide="flower-2" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">Hatha Yoga</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            The foundation of all yoga practice. Slow, intentional movements. Deep, conscious breathing. A return to the basics that are anything but basic. Hatha yoga builds strength, flexibility, and inner calm. It teaches patience. Presence. The art of being exactly where you are.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Classes focus on alignment, breath work, and mindful movement.
+                        </p>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="mb-2">
+                        <i data-lucide="sparkles" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">Reiki Healing</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            Energy healing that restores balance. Reiki works with your body's natural ability to heal. Through gentle touch and energy channeling, it releases blockages. Reduces stress. Promotes deep relaxation. A practice that honors the subtle energies within and around you.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Sessions are deeply restorative. Suitable for anyone seeking energetic balance.
+                        </p>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="mb-2">
+                        <i data-lucide="brain" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">Meditation Guidance</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            The practice of presence. Of returning to the moment. Meditation is not about emptying the mind. It is about observing it. About finding stillness within the movement of thoughts. I guide you through techniques that work for your life. For your schedule. For your unique mind.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Learn practices you can carry into daily life. Beyond the cushion.
+                        </p>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+                    <div class="mb-2">
+                        <i data-lucide="heart-handshake" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">Body-Oriented Therapy</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            The body holds wisdom. Trauma. Joy. Memory. Body-oriented therapy honors this. Through movement, breath, and mindful awareness, we access what words cannot reach. We release what no longer serves. We restore what was lost. A gentle, powerful path to healing.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Integrates movement, breath work, and therapeutic dialogue.
+                        </p>
+                    </div>
+                </div>
+                <div class="card card-featured" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                    <div class="mb-2">
+                        <i data-lucide="sparkle" class="w-12 h-12 text-rose-dust mb-6"></i>
+                        <h3 class="text-2xl font-sans font-medium text-primary-soft mb-5 tracking-tight">The Complete Journey</h3>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            A comprehensive approach to wellness. This package integrates multiple practices into a cohesive path. Yoga for strength and flexibility. Reiki for energetic balance. Meditation for mental clarity. Body-oriented therapy for deep healing.
+                        </p>
+                        <p class="text-base md:text-lg text-primary-soft leading-relaxed mb-5 font-light">
+                            Each session builds on the last. Creating a foundation of physical strength, emotional resilience, and spiritual alignment. Designed for those committed to transformation. To showing up for themselves fully.
+                        </p>
+                        <p class="text-sm text-sage-green italic font-light">
+                            Sessions are tailored to your needs. Your goals. Your unique journey.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-warm-beige">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-16 md:mb-20">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    Join a Class
+                </h2>
+                <p class="text-xl md:text-2xl text-primary-soft text-center mt-8 mb-4 leading-relaxed max-w-3xl mx-auto font-light" data-aos="fade-up" data-aos-delay="100">
+                    Weekly classes in London. Private sessions available by appointment. Each practice is designed to meet you where you are. To guide you where you want to go.
+                </p>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <div class="space-y-6 md:space-y-8 mb-16">
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                        <div class="flex-1">
+                            <p class="text-sm text-sage-green mb-3 font-light tracking-wide uppercase">Fly-Aerial Yoga</p>
+                            <h3 class="text-xl md:text-2xl font-sans font-medium text-primary-soft mb-3 tracking-tight">Experience the freedom of movement in suspension</h3>
+                            <p class="text-base md:text-lg text-primary-soft font-light">Build strength. Find release. Discover new perspectives.</p>
+                        </div>
+                        <a href="#contact" class="btn-primary w-full md:w-auto md:min-w-[160px]">Book Now</a>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                        <div class="flex-1">
+                            <p class="text-sm text-sage-green mb-3 font-light tracking-wide uppercase">Hatha Yoga</p>
+                            <h3 class="text-xl md:text-2xl font-sans font-medium text-primary-soft mb-3 tracking-tight">Slow, mindful practice</h3>
+                            <p class="text-base md:text-lg text-primary-soft font-light">Deep breathing. Gentle movement. A return to presence.</p>
+                        </div>
+                        <a href="#contact" class="btn-primary w-full md:w-auto md:min-w-[160px]">Book Now</a>
+                    </div>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                        <div class="flex-1">
+                            <p class="text-sm text-sage-green mb-3 font-light tracking-wide uppercase">Meditation Circle</p>
+                            <h3 class="text-xl md:text-2xl font-sans font-medium text-primary-soft mb-3 tracking-tight">Group meditation for community and support</h3>
+                            <p class="text-base md:text-lg text-primary-soft font-light">Learn techniques. Share practice. Find stillness together.</p>
+                        </div>
+                        <a href="#contact" class="btn-primary w-full md:w-auto md:min-w-[160px]">Book Now</a>
+                    </div>
+                </div>
+                <div class="card card-featured" data-aos="fade-up" data-aos-duration="800" data-aos-delay="500">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+                        <div class="flex-1">
+                            <p class="text-sm text-sage-green mb-3 font-light tracking-wide uppercase">Reiki Healing Sessions</p>
+                            <h3 class="text-xl md:text-2xl font-sans font-medium text-primary-soft mb-3 tracking-tight">Individual energy healing</h3>
+                            <p class="text-base md:text-lg text-primary-soft font-light">Deep relaxation. Energetic balance restoration.</p>
+                        </div>
+                        <a href="#contact" class="btn-primary w-full md:w-auto md:min-w-[160px]">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="600">
+                <a href="#contact" class="btn-secondary">Inquire About Private Sessions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-natural-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-20 md:mb-28">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    Stories of Transformation
+                </h2>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <div class="space-y-16 md:space-y-20">
+                <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="quote mb-8 max-w-4xl mx-auto">
+                        "Alina's approach is unlike any other. She sees the whole person. Not just the body. Not just the mind. The integration of both. My practice has transformed. So have I."
+                    </div>
+                    <p class="text-sm text-sage-green font-light tracking-wide">— Sarah M., London</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="quote mb-8 max-w-4xl mx-auto">
+                        "After years of trying different wellness approaches, I found what I was looking for. A practice that honors both strength and softness. Discipline and surrender. Alina guides with wisdom and grace."
+                    </div>
+                    <p class="text-sm text-sage-green font-light tracking-wide">— Emma K., London</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                    <div class="quote mb-8 max-w-4xl mx-auto">
+                        "The aerial yoga classes are extraordinary. But it's more than the practice. It's the way Alina creates space. For growth. For release. For becoming more fully yourself."
+                    </div>
+                    <p class="text-sm text-sage-green font-light tracking-wide">— James R., London</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="quote mb-8 max-w-4xl mx-auto">
+                        "Reiki with Alina has been deeply healing. She creates a safe space. For release. For restoration. For returning to balance."
+                    </div>
+                    <p class="text-sm text-sage-green font-light tracking-wide">— Maria L., London</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 md:py-32 lg:py-40 px-6 md:px-12 bg-warm-beige">
+        <div class="max-w-2xl mx-auto">
+            <div class="text-center mb-16 md:mb-20">
+                <div class="section-divider mb-8"></div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-serif font-light text-primary-deep mb-6 leading-tight" data-aos="fade-up">
+                    Let's Connect
+                </h2>
+                <p class="text-xl md:text-2xl text-primary-soft text-center mt-8 leading-relaxed font-light" data-aos="fade-up" data-aos-delay="100">
+                    Begin your journey. Book a class. Inquire about private sessions. I'm here to guide you.
+                </p>
+                <div class="section-divider mt-8"></div>
+            </div>
+            <form class="space-y-8 mb-16" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-primary-soft mb-3 font-light">Name</label>
+                    <input type="text" id="name" name="name" required class="input-field w-full px-5 py-4 bg-natural-white border border-E8E5E0 rounded-sm focus:outline-none transition-all" placeholder="Your name">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-primary-soft mb-3 font-light">Email</label>
+                    <input type="email" id="email" name="email" required class="input-field w-full px-5 py-4 bg-natural-white border border-E8E5E0 rounded-sm focus:outline-none transition-all" placeholder="your.email@example.com">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-primary-soft mb-3 font-light">Message</label>
+                    <textarea id="message" name="message" rows="6" required class="input-field w-full px-5 py-4 bg-natural-white border border-E8E5E0 rounded-sm focus:outline-none transition-all resize-none" placeholder="Tell me about your wellness journey. What are you seeking? What calls to you?"></textarea>
+                </div>
+                <button type="submit" class="btn-primary w-full">Send Message</button>
+            </form>
+            <div class="text-center" data-aos="fade-up" data-aos-duration="800" data-aos-delay="300">
+                <p class="text-lg text-primary-soft mb-6 font-light">Prefer to connect directly?</p>
+                <a href="https://www.instagram.com/alina.yogalife" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-primary-soft hover:text-rose-dust transition-colors group">
+                    <i data-lucide="instagram" class="w-6 h-6 group-hover:scale-110 transition-transform"></i>
+                    <span class="text-base font-light">Follow on Instagram for practice insights and inspiration</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 md:py-20 px-6 md:px-12 bg-primary-deep text-natural-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h3 class="font-serif text-3xl md:text-4xl font-light mb-6 tracking-tight">Holistic Guidance for Body & Mind Harmony</h3>
+                <p class="text-natural-white/75 text-base md:text-lg mb-3 font-light">A practice. A path. A return to yourself.</p>
+                <p class="text-natural-white/70 text-sm md:text-base font-light">Based in London. Serving those who seek transformation through movement, mindfulness, and presence.</p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-12">
+                <a href="#about" class="text-natural-white/70 hover:text-natural-white text-sm font-light transition-colors">About</a>
+                <a href="#services" class="text-natural-white/70 hover:text-natural-white text-sm font-light transition-colors">Services</a>
+                <a href="#schedule" class="text-natural-white/70 hover:text-natural-white text-sm font-light transition-colors">Schedule</a>
+                <a href="#contact" class="text-natural-white/70 hover:text-natural-white text-sm font-light transition-colors">Contact</a>
+            </div>
+            <div class="text-center mb-8">
+                <a href="https://www.instagram.com/alina.yogalife" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 text-natural-white/70 hover:text-natural-white transition-colors group">
+                    <i data-lucide="instagram" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+                    <span class="text-sm font-light">Instagram</span>
+                </a>
+            </div>
+            <div class="text-center text-natural-white/50 text-xs font-light">
+                <p>© 2024 Alina Smirnova-Yefimenko. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/447737701444" target="_blank" rel="noopener noreferrer" class="whatsapp-button" aria-label="Contact via WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7 text-white"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 120,
+            disable: function() {
+                return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+            }
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileMenuBtn.querySelector('i');
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.setAttribute('data-lucide', 'menu');
+                } else {
+                    icon.setAttribute('data-lucide', 'x');
+                }
+                lucide.createIcons();
+            });
+        }
+        
+        // Close mobile menu on link click
+        if (mobileMenu) {
+            const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.setAttribute('data-lucide', 'menu');
+                    lucide.createIcons();
+                });
+            });
+        }
+        
+        // Navbar background on scroll
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 100) {
+                navbar.classList.add('bg-natural-white');
+                navbar.classList.remove('bg-natural-white/98');
+            } else {
+                navbar.classList.remove('bg-natural-white');
+                navbar.classList.add('bg-natural-white/98');
+            }
+        });
+        
+        // Form submission (basic - would need backend for actual submission)
+        const form = document.querySelector('form');
+        if (form) {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // In a real implementation, this would send to a backend
+                alert('Thank you. Your message has been sent. I\'ll be in touch soon.');
+                form.reset();
+            });
+        }
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && href !== '') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const offsetTop = target.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
